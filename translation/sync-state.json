@@ -47634,7 +47634,7 @@
       "src_commit": "a234c7567dd7d1b8fdb8fb689c5b8f19f638076e",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+nativereview-zh",
       "edited": false
     },
     "Start_Here/Shielded_Zcash_Explained_Simply.md": {
@@ -47642,7 +47642,7 @@
       "src_commit": "9a0bdcb5ded5ce4c0ae8e5d97d752e742047f28e",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+nativereview-zh",
       "edited": false
     },
     "Start_Here/Using_This_Wiki.md": {
